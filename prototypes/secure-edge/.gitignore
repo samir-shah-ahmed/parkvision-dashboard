@@ -1,0 +1,8 @@
+pki/
+*.db*
+*.key
+firmware/main/*.crt
+firmware/main/settings.h
+__pycache__/
+build/
+models/

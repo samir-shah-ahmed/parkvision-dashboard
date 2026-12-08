@@ -1,0 +1,15 @@
+[Unit]
+Description=ParkVi edge service
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=parkvi
+WorkingDirectory=/opt/parkvi
+ExecStart=/usr/bin/python3 -m edge.main --config config/edge.json
+Restart=on-failure
+LimitCORE=0
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

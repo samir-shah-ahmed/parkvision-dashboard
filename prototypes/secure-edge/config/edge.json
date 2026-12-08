@@ -1,0 +1,81 @@
+{
+  "bind": "0.0.0.0",
+  "port": 8443,
+  "lot_id": "bellevue",
+  "database": "edge.db",
+  "model": "models/yolov5n.onnx",
+  "engine": null,
+  "cert": "pki/edge.crt",
+  "key": "pki/edge.key",
+  "camera_ca": "pki/camera-ca.crt",
+  "server_url": "https://localhost:9443/parking",
+  "server_ca": "pki/server-ca.crt",
+  "server_client_cert": "pki/edge-client.crt",
+  "server_client_key": "pki/edge-client.key",
+  "stale_seconds": 45,
+  "max_jpeg_bytes": 500000,
+  "cameras": {
+    "BEL-CAM-001": {
+      "resolution": [
+        640,
+        480
+      ],
+      "homography": [
+        [
+          0.05,
+          0,
+          0
+        ],
+        [
+          0,
+          0.05,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "zone": [
+        [
+          0,
+          0
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          32,
+          24
+        ],
+        [
+          0,
+          24
+        ]
+      ],
+      "candidates": [
+        [
+          2,
+          2,
+          3,
+          6
+        ],
+        [
+          5,
+          2,
+          3,
+          6
+        ],
+        [
+          8,
+          2,
+          3,
+          6
+        ]
+      ],
+      "vehicle_radius_m": 3.5
+    }
+  }
+}

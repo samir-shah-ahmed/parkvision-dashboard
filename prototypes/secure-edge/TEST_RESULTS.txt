@@ -1,0 +1,17 @@
+test_bad_image_disposal (test_pipeline.Tests.test_bad_image_disposal) ... ok
+test_bounded_outbox (test_pipeline.Tests.test_bounded_outbox) ... ok
+test_detector_failure_disposal (test_pipeline.Tests.test_detector_failure_disposal) ... ok
+test_disposal_and_unknown (test_pipeline.Tests.test_disposal_and_unknown) ... ok
+test_expiration (test_pipeline.Tests.test_expiration) ... ok
+test_occupied (test_pipeline.Tests.test_occupied) ... ok
+test_resolution (test_pipeline.Tests.test_resolution) ... ok
+test_authenticated_upload_and_replay (test_tls.TLS.test_authenticated_upload_and_replay) ... /mnt/data/ParkVi/edge/main.py:73: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+  ctx=ssl.SSLContext(ssl.PROTOCOL_TLS); ctx.options |= ssl.OP_NO_TLSv1 | ssl.OP_NO_TLSv1_1; ctx.load_cert_chain(cert,key); ctx.load_verify_locations(ca); ctx.verify_mode=ssl.CERT_REQUIRED; return ctx
+/mnt/data/ParkVi/edge/main.py:73: DeprecationWarning: ssl.OP_NO_SSL*/ssl.OP_NO_TLS* options are deprecated
+  ctx=ssl.SSLContext(ssl.PROTOCOL_TLS); ctx.options |= ssl.OP_NO_TLSv1 | ssl.OP_NO_TLSv1_1; ctx.load_cert_chain(cert,key); ctx.load_verify_locations(ca); ctx.verify_mode=ssl.CERT_REQUIRED; return ctx
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.027s
+
+OK

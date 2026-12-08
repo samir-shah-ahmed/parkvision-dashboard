@@ -1,0 +1,2 @@
+# Secure ESP32 / Jetson prototype
+The earlier standalone prototype is included under secure-edge for development only. It is not wired into the main FastAPI backend or Vue dashboard. Its own backend, model and configuration are separate. Do not deploy the existing application expecting RAM-only image handling or mutual TLS; those requirements need an integrated ingestion API, schema mapping, authentication and hardware validation. See secure-edge/README.md for its independent setup.

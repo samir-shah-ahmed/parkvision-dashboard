@@ -1,0 +1,84 @@
+TAP version 13
+# Subtest: locked slots cannot drag or expose transform handles
+ok 1 - locked slots cannot drag or expose transform handles
+  ---
+  duration_ms: 1.954011
+  type: 'test'
+  ...
+# Subtest: cursor resize saves fractional dimensions and rotation saves its angle
+ok 2 - cursor resize saves fractional dimensions and rotation saves its angle
+  ---
+  duration_ms: 1.443258
+  type: 'test'
+  ...
+# Subtest: drawing creates a centered small rectangle and cleans up document events
+ok 3 - drawing creates a centered small rectangle and cleans up document events
+  ---
+  duration_ms: 2.736072
+  type: 'test'
+  ...
+# Subtest: tiny clicks do not create a space, and destroy cancels drawing
+ok 4 - tiny clicks do not create a space, and destroy cancels drawing
+  ---
+  duration_ms: 0.480287
+  type: 'test'
+  ...
+# Subtest: multiple selections highlight all selected slots without resize handles and forward Shift clicks
+ok 5 - multiple selections highlight all selected slots without resize handles and forward Shift clicks
+  ---
+  duration_ms: 0.489364
+  type: 'test'
+  ...
+# Subtest: Select mode drags a marquee and forwards bounds plus Shift state
+ok 6 - Select mode drags a marquee and forwards bounds plus Shift state
+  ---
+  duration_ms: 0.358563
+  type: 'test'
+  ...
+# Subtest: unknown and stale occupancy never render as available
+ok 7 - unknown and stale occupancy never render as available
+  ---
+  duration_ms: 0.734723
+  type: 'test'
+  ...
+# Subtest: Shift selection adds and removes IDs, ordinary click selects one
+ok 8 - Shift selection adds and removes IDs, ordinary click selects one
+  ---
+  duration_ms: 1.638948
+  type: 'test'
+  ...
+# Subtest: group movement preserves spacing at canvas edges and leaves locked items unchanged
+ok 9 - group movement preserves spacing at canvas edges and leaves locked items unchanged
+  ---
+  duration_ms: 0.448097
+  type: 'test'
+  ...
+# Subtest: an entirely locked group does not move
+ok 10 - an entirely locked group does not move
+  ---
+  duration_ms: 1.248719
+  type: 'test'
+  ...
+# Subtest: box selection includes fully enclosed rotated items and excludes partial overlaps
+ok 11 - box selection includes fully enclosed rotated items and excludes partial overlaps
+  ---
+  duration_ms: 0.555593
+  type: 'test'
+  ...
+# Subtest: paste preserves each name, dimensions and spacing with new IDs and unlinked copies
+ok 12 - paste preserves each name, dimensions and spacing with new IDs and unlinked copies
+  ---
+  duration_ms: 0.434546
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 101.877273
+
+Vite build: blocked by missing dependencies (vite/package.json; npm offline cache lacked Vuetify). Browser and hardware tests not run.
